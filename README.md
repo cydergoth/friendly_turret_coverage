@@ -97,7 +97,7 @@ Star Valor BepInEx mods, skip to step 2.
 `BepInEx/LogOutput.log` should contain:
 
 ```
-[Info   :Friendly Turret Coverage] Friendly Turret Coverage 1.1.0 loaded
+[Info   :Friendly Turret Coverage] Friendly Turret Coverage 1.1.1 loaded
 ```
 
 If the log file doesn't exist, BepInEx isn't running. Check that the files are next to
@@ -171,7 +171,7 @@ the text after each number. Please send corrections as a pull request or an issu
 ## Compatibility
 
 - Requires the Base Building DLC.
-- Built against Star Valor Steam build 24937123 (Unity 2019.4.41f1) and BepInEx 5.4.23.2.
+- Built against Star Valor 2.2.5e (Steam build 26820477, Unity 2019.4.41f1) and BepInEx 5.4.23.2.
 - Works alongside [Production Summary](https://github.com/cydergoth/production_summary),
   [Extended Fleet Commands](https://github.com/cydergoth/extended_fleet_commands) and
   [Radar Scanner](https://github.com/cydergoth/radar-scanner).
