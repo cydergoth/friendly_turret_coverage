@@ -103,6 +103,11 @@ namespace FriendlyTurretCoverage
                 {
                     continue;
                 }
+                // A hardpoint light is a spotlight in a weapon slot: turrets never fire it.
+                if (weapon.wRef.compType == WeaponCompType.LightObject)
+                {
+                    continue;
+                }
                 int k = (int)DamageKinds.Of(weapon.wRef);
                 kindRange[k] = Mathf.Max(kindRange[k], weapon.range);
                 kindUnrestricted[k] |= DamageKinds.IsMissile(weapon.wRef);
